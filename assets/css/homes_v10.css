@@ -1,0 +1,3 @@
+.x4-foto{height:700px;left:10px}
+@media(min-width:961px) and (max-width:1240px){.x4-foto{height:50vw;left:0}}
+@media(max-width:960px){.x4-foto{height:auto;width:78%;margin:0 auto}}
